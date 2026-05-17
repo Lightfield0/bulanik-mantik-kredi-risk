@@ -1,0 +1,7 @@
+﻿Senaryo,Gelir,Borç %,Skor,İş (yıl),Risk,Kategori,Karar,Beklenen,Eşleşti?,Aktif kural
+İdeal müşteri,80000,10,1850,15,9.29,Çok Düşük Risk,"ONAY — Standart faiz, hızlı süreç",Çok Düşük Risk,BAŞARILI,1
+Yüksek riskli müşteri,8000,85,350,1,81.73,Çok Yüksek Risk,RED — Kredi başvurusu reddedildi,Çok Yüksek Risk,BAŞARILI,3
+Genç çalışan,25000,45,1550,2,39.72,Düşük Risk,ONAY — Düşük faizli kredi,Düşük Risk,BAŞARILI,2
+Yüksek gelir / kötü sicil,70000,30,600,10,78.73,Yüksek Risk,ŞARTLI — Teminat / kefil talep et,Yüksek Risk,BAŞARILI,2
+Düşük gelir / temiz sicil,9000,20,1750,20,30.0,Düşük Risk,ONAY — Düşük faizli kredi,Düşük Risk,BAŞARILI,1
+Sınır vakası,35000,50,1300,8,50.0,Orta Risk,KOŞULLU ONAY — Yüksek faizli kredi,Orta Risk,BAŞARILI,3
